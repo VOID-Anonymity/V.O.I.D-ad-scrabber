@@ -1,4 +1,4 @@
-# V.O.I.D Fast Scrabber | 2026-12-13 11:59:08.367310
+# V.O.I.D Fast Scrabber | 2026-12-15 18:39:42.320068
 # Автоматический бан-лист рекламных доменов
 
 0.0.0.0 ads-help.brave.com
@@ -17,10 +17,10 @@
 0.0.0.0 help.juicyads.com
 0.0.0.0 juicyads.com
 0.0.0.0 manage.juicyads.com
+0.0.0.0 notifications-tracker.rutube.ru
 0.0.0.0 ogads-pa.clients6.google.com
 0.0.0.0 p.adsymptotic.com
 0.0.0.0 popads.net
-0.0.0.0 rutracker.org
 0.0.0.0 staging.juicyads.com
 0.0.0.0 static.popads.net
 0.0.0.0 threads.com
