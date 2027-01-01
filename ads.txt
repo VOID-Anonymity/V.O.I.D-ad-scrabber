@@ -1,7 +1,8 @@
-# V.O.I.D Fast Scrabber | 2026-12-31 05:18:47.497647
+# V.O.I.D Fast Scrabber | 2027-01-01 05:41:46.879296
 # Автоматический бан-лист рекламных доменов
 
 0.0.0.0 ads-help.brave.com
+0.0.0.0 ads-media.wildberries.ru
 0.0.0.0 ads.adfox.ru
 0.0.0.0 ads.betweendigital.com
 0.0.0.0 ads.brave.com
@@ -13,6 +14,7 @@
 0.0.0.0 analytics.brave.com
 0.0.0.0 cdn.targetads.io
 0.0.0.0 certificate.adscore.com
+0.0.0.0 eye.targetads.io
 0.0.0.0 google-analytics.com
 0.0.0.0 help.juicyads.com
 0.0.0.0 juicyads.com
@@ -20,11 +22,15 @@
 0.0.0.0 notifications-tracker.rutube.ru
 0.0.0.0 ogads-pa.clients6.google.com
 0.0.0.0 p.adsymptotic.com
+0.0.0.0 pixel.dsp.onetarget.ru
 0.0.0.0 popads.net
 0.0.0.0 rutracker.org
 0.0.0.0 staging.juicyads.com
 0.0.0.0 static.popads.net
+0.0.0.0 sync.adsp.io
+0.0.0.0 sync.gonet-ads.com
 0.0.0.0 threads.com
+0.0.0.0 tracker.smartcallback.ru
 0.0.0.0 tracker.yandex.com
 0.0.0.0 tracker.yandex.ru
 0.0.0.0 ux13.juicyads.com
